@@ -1,0 +1,2 @@
+# How to Export One or More Images
+After you have retrieved some images locally (see Importing Images), click the Export Images button on the SeeFood Client interface. The images will be sent to the SeeFood server, one by one, to be evaluated. You will receive an evaluation and confidence level for SeeFood's decision. You can view more detailed images in the Archives.
