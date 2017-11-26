@@ -1,0 +1,2 @@
+# Importing One or More Images
+To have SeeFood evaluate images, you must first load them onto the SeeFood client. To do this, you click on the Import Images button, which will open your computer's file system explorer. You can select one or more images at a time. Depending on your operating system, you can select more than one by either left-clickng and dragging over multiple files, or left-clicking while holding down the Ctrl key. Click Okay when you have selected all of your desired images.
